@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 <!-- agent:start -->
 ### 🤖 Autonomous AI-security lab
-My self-hosted agent builds and extends defensive security tools daily; I review and merge every PR. **1 projects · 1 builds** so far.
+My self-hosted agent builds and extends defensive security tools daily; I review and merge every PR. **1 projects · 1 merged PRs** so far.
 
 | Date | Project | Theme | |
 |---|---|---|---|
