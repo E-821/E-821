@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- agent:start -->
+### 🤖 Autonomous AI-security lab
+My self-hosted agent builds and extends defensive security tools daily; I review and merge every PR. **1 projects · 1 builds** so far.
+
+| Date | Project | Theme | |
+|---|---|---|---|
+| 2026-12-01 | [LLM guardrail proxy](https://github.com/E-821/agent-lab/tree/main/projects/guardrail-proxy) | llm-redteam | [PR](https://github.com/E-821/agent-lab/pull/1) |
+<!-- agent:end -->
